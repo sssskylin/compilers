@@ -7,3 +7,4 @@
 - [lab 2](./lab002/REPORT.md)
 - [lab 3](./lab003/REPORT.md)
 - [lab 4](./lab004/REPORT.md) (часть B в том же отчёте)
+- [lab 5](./lab005/REPORT.md)
